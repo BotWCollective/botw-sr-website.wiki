@@ -20,5 +20,5 @@
 }
 ```
 ### Formatting
-* Indenting can help to group styling of the same element, for example pseudo-elements or different states. Care should be taken that nesting does not become overly-specific, however.
+* Indenting can help to group styling of the same element, for example pseudo-elements or different states. Care should be taken that nesting does not become overly-specific when it is not required, however.
 * Tabs should be two spaces wide and used appropriately. A blank line should separate each complete selector when there is no nesting. 
