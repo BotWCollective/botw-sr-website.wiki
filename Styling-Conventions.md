@@ -3,7 +3,7 @@
 * Custom properties should be used over sass variables where possible. They should be declared in the `:root` tag when globally scoped. 
 * Custom property names should be in the format `--type-subtype-value`. For example `--clr-accent-600` for an accent color of weight 600. 
 * Types should be a shorthand for whatever is being stored, for example "clr" for color, "fw" for font weight.
-* Sub-types should be human readable. Not all properties may need a sub-type, for example font weight.
+* Sub-types should be human readable. Some properties may need just type and subtype, just type, or just type and value, for example font weight.
 * Values should range from 100 to 900, where 900 is the largest, darkest, or heaviest value. `--clr-grey-900` should be black or a similar dark colour.
 
 ### Classes and IDs
