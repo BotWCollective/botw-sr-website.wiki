@@ -8,13 +8,13 @@
 
 ### Classes and IDs
 * IDs should be avoided when possible.
-* Class names should be hyphen separated, getting more specific from left to right. For example, `header-nav-link`. This allows for the `&` selector to be used in styling:
+* Class names should be underscore separated, getting more specific from left to right. For example, `header_nav_link`. This allows for the `&` selector to be used in styling:
 ```scss
 .header {
   //some styling
-  &-nav {
+  &_nav {
     //some styling
-    &-link {
+    &_link {
       //some styling
     }
   }
