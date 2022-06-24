@@ -1,6 +1,7 @@
 # Styling Conventions
 ### Custom Properties
 * Custom properties should be used over sass variables where possible. They should be declared in the `:root` tag when globally scoped. 
+    * _An exception to this is font sizing, which should be declared in the body tag. This allows users to increase the size of all fonts on the page, for accessibility reasons._
 * Custom property names should be in the format `--type-subtype-value`. For example `--clr-accent-600` for an accent color of weight 600. 
 * Types should be a shorthand for whatever is being stored, for example "clr" for color, "fw" for font weight.
 * Sub-types should be human readable. Some properties may need just type and subtype, just type, or just type and value, for example font weight.
